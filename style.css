@@ -1,0 +1,30 @@
+table{
+    width: 300px;
+    height: 200px;
+}
+
+table, th, tr, td{
+    border: solid black 2px;
+    border-collapse: collapse;
+}
+
+td{
+    text-align: center;
+}
+
+th{
+    color: red;
+}
+
+h1{
+    background-color:brown;
+}
+
+#A{
+    background-color: rgb(79, 107, 251);
+    color: white;
+}
+
+.fail{
+    background-color: red;
+}
